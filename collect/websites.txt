@@ -1,0 +1,38 @@
+# websites.txt — 20 target websites for WFP data collection
+# Format: label<TAB>url
+# Labels must be filesystem-safe (no dots, slashes).
+# Keep total at exactly 20 entries.
+
+# News (5)
+bbc	https://www.bbc.com
+cnn	https://www.cnn.com
+nytimes	https://www.nytimes.com
+guardian	https://www.theguardian.com
+reuters	https://www.reuters.com
+
+# Social (3)
+reddit	https://www.reddit.com
+twitter	https://www.twitter.com
+linkedin	https://www.linkedin.com
+
+# Tech / Dev (3)
+github	https://www.github.com
+stackoverflow	https://www.stackoverflow.com
+wikipedia	https://www.wikipedia.org
+
+# Shopping (2)
+amazon	https://www.amazon.com
+ebay	https://www.ebay.com
+
+# Entertainment (3)
+youtube	https://www.youtube.com
+netflix	https://www.netflix.com
+imdb	https://www.imdb.com
+
+# Search (2)
+google	https://www.google.com
+bing	https://www.bing.com
+
+# Other (2)
+espn	https://www.espn.com
+medium	https://www.medium.com
