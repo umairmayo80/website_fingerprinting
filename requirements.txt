@@ -1,0 +1,27 @@
+# ── Data collection ───────────────────────────────────────────────────────────
+selenium>=4.10.0
+webdriver-manager>=4.0.0
+scapy>=2.5.0
+
+# ── Analysis / ML ────────────────────────────────────────────────────────────
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+xgboost>=1.7.0
+joblib>=1.3.0
+tqdm>=4.65.0
+
+# ── Semantic evaluation ───────────────────────────────────────────────────────
+# sentence-transformers>=2.2.0
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+jupyter>=1.0.0
+notebook>=7.0.0
+ipykernel>=6.0.0
+
+# ── System dependency (not pip-installable) ───────────────────────────────────
+# tshark: sudo apt install tshark
+# User must be in the 'wireshark' group:  sudo usermod -aG wireshark $USER
